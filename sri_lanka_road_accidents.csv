@@ -1,0 +1,601 @@
+Date,Time,District,Road_Type,Weather,Vehicle_Type,Severity
+2018-01-01,06:51,Kandy,Main Road,Foggy,Car,Minor
+2018-01-02,14:42,Kandy,Urban Road,Clear,Three-Wheeler,Minor
+2018-01-03,07:20,Jaffna,Urban Road,Rainy,Car,Minor
+2018-01-04,06:57,Gampaha,Highway,Clear,Bus,Major
+2018-01-05,18:22,Jaffna,Highway,Clear,Three-Wheeler,Major
+2018-01-06,10:10,Galle,Main Road,Rainy,Bus,Minor
+2018-01-07,23:52,Colombo,Highway,Clear,Three-Wheeler,Minor
+2018-01-08,03:39,Kurunegala,Highway,Clear,Bus,Minor
+2018-01-09,23:02,Gampaha,Urban Road,Clear,Motorcycle,Minor
+2018-01-10,21:52,Colombo,Rural Road,Clear,Bus,Minor
+2018-01-11,01:23,Gampaha,Highway,Clear,Motorcycle,Minor
+2018-01-12,11:29,Matara,Rural Road,Clear,Bus,Minor
+2018-01-13,05:01,Jaffna,Highway,Foggy,Three-Wheeler,Fatal
+2018-01-14,20:32,Kandy,Highway,Clear,Three-Wheeler,Minor
+2018-01-15,11:57,Kurunegala,Main Road,Rainy,Three-Wheeler,Minor
+2018-01-16,21:43,Jaffna,Main Road,Clear,Truck,Minor
+2018-01-17,16:26,Colombo,Main Road,Rainy,Car,Minor
+2018-01-18,09:27,Matara,Rural Road,Clear,Three-Wheeler,Minor
+2018-01-19,15:14,Matara,Urban Road,Foggy,Motorcycle,Major
+2018-01-20,14:50,Matara,Highway,Clear,Three-Wheeler,Minor
+2018-01-21,11:54,Colombo,Highway,Clear,Truck,Minor
+2018-01-22,19:56,Colombo,Highway,Clear,Motorcycle,Fatal
+2018-01-23,02:36,Colombo,Rural Road,Clear,Truck,Major
+2018-01-24,18:06,Colombo,Main Road,Clear,Motorcycle,Major
+2018-01-25,20:08,Matara,Urban Road,Clear,Bus,Minor
+2018-01-26,06:17,Matara,Rural Road,Rainy,Car,Major
+2018-01-27,03:24,Gampaha,Main Road,Clear,Car,Minor
+2018-01-28,13:49,Jaffna,Rural Road,Clear,Truck,Minor
+2018-01-29,08:25,Kurunegala,Urban Road,Rainy,Car,Minor
+2018-01-30,20:01,Kandy,Main Road,Rainy,Truck,Minor
+2018-01-31,19:27,Matara,Rural Road,Clear,Truck,Minor
+2018-02-01,14:59,Kandy,Urban Road,Clear,Truck,Minor
+2018-02-02,06:43,Jaffna,Highway,Clear,Car,Fatal
+2018-02-03,07:46,Jaffna,Urban Road,Rainy,Truck,Fatal
+2018-02-04,02:13,Kandy,Highway,Rainy,Car,Major
+2018-02-05,16:35,Matara,Rural Road,Clear,Truck,Minor
+2018-02-06,17:39,Kandy,Main Road,Rainy,Three-Wheeler,Major
+2018-02-07,03:01,Gampaha,Main Road,Rainy,Truck,Minor
+2018-02-08,05:53,Galle,Rural Road,Clear,Motorcycle,Major
+2018-02-09,09:03,Matara,Main Road,Rainy,Truck,Minor
+2018-02-10,21:28,Matara,Main Road,Clear,Bus,Major
+2018-02-11,17:25,Kurunegala,Highway,Clear,Truck,Minor
+2018-02-12,11:33,Colombo,Rural Road,Clear,Motorcycle,Major
+2018-02-13,09:35,Galle,Urban Road,Clear,Motorcycle,Fatal
+2018-02-14,13:30,Jaffna,Highway,Clear,Car,Minor
+2018-02-15,15:14,Matara,Rural Road,Foggy,Three-Wheeler,Minor
+2018-02-16,07:13,Kandy,Highway,Clear,Truck,Fatal
+2018-02-17,22:59,Galle,Urban Road,Clear,Car,Minor
+2018-02-18,07:20,Kurunegala,Urban Road,Clear,Three-Wheeler,Major
+2018-02-19,15:44,Jaffna,Rural Road,Foggy,Truck,Minor
+2018-02-20,17:46,Colombo,Urban Road,Clear,Bus,Minor
+2018-02-21,20:23,Colombo,Highway,Clear,Truck,Minor
+2018-02-22,12:40,Kurunegala,Urban Road,Clear,Motorcycle,Minor
+2018-02-23,14:44,Kurunegala,Highway,Clear,Motorcycle,Major
+2018-02-24,00:24,Kandy,Highway,Foggy,Bus,Minor
+2018-02-25,06:08,Matara,Urban Road,Foggy,Car,Minor
+2018-02-26,23:00,Colombo,Rural Road,Clear,Three-Wheeler,Minor
+2018-02-27,11:07,Jaffna,Main Road,Foggy,Truck,Minor
+2018-02-28,23:10,Galle,Urban Road,Rainy,Motorcycle,Major
+2018-03-01,18:16,Jaffna,Highway,Rainy,Car,Fatal
+2018-03-02,07:34,Gampaha,Highway,Clear,Bus,Minor
+2018-03-03,02:32,Gampaha,Urban Road,Clear,Motorcycle,Major
+2018-03-04,04:41,Kurunegala,Rural Road,Clear,Bus,Major
+2018-03-05,06:57,Kandy,Rural Road,Rainy,Truck,Minor
+2018-03-06,08:27,Gampaha,Highway,Clear,Three-Wheeler,Fatal
+2018-03-07,06:08,Colombo,Highway,Clear,Motorcycle,Minor
+2018-03-08,07:11,Jaffna,Rural Road,Clear,Motorcycle,Minor
+2018-03-09,01:32,Jaffna,Main Road,Rainy,Truck,Major
+2018-03-10,15:54,Kurunegala,Urban Road,Clear,Car,Minor
+2018-03-11,22:23,Matara,Highway,Rainy,Three-Wheeler,Major
+2018-03-12,04:34,Matara,Highway,Foggy,Motorcycle,Major
+2018-03-13,11:39,Galle,Rural Road,Clear,Three-Wheeler,Minor
+2018-03-14,21:26,Kurunegala,Urban Road,Rainy,Motorcycle,Major
+2018-03-15,02:00,Galle,Rural Road,Clear,Three-Wheeler,Minor
+2018-03-16,02:36,Matara,Urban Road,Rainy,Bus,Minor
+2018-03-17,14:13,Kurunegala,Urban Road,Clear,Motorcycle,Major
+2018-03-18,02:00,Kurunegala,Urban Road,Rainy,Three-Wheeler,Fatal
+2018-03-19,04:25,Kurunegala,Highway,Rainy,Car,Minor
+2018-03-20,22:13,Matara,Main Road,Foggy,Bus,Minor
+2018-03-21,06:26,Galle,Rural Road,Rainy,Bus,Major
+2018-03-22,08:14,Galle,Main Road,Clear,Car,Major
+2018-03-23,14:25,Kurunegala,Rural Road,Rainy,Three-Wheeler,Major
+2018-03-24,09:59,Gampaha,Urban Road,Rainy,Truck,Minor
+2018-03-25,12:50,Kandy,Highway,Clear,Car,Minor
+2018-03-26,06:48,Matara,Main Road,Clear,Three-Wheeler,Minor
+2018-03-27,19:31,Kandy,Highway,Foggy,Car,Major
+2018-03-28,03:29,Kandy,Rural Road,Rainy,Car,Minor
+2018-03-29,04:22,Galle,Highway,Rainy,Motorcycle,Minor
+2018-03-30,06:44,Galle,Highway,Clear,Three-Wheeler,Fatal
+2018-03-31,14:42,Gampaha,Main Road,Rainy,Truck,Minor
+2018-04-01,03:12,Kandy,Urban Road,Clear,Motorcycle,Fatal
+2018-04-02,06:58,Kandy,Highway,Rainy,Car,Major
+2018-04-03,18:21,Kurunegala,Urban Road,Clear,Car,Major
+2018-04-04,01:41,Galle,Rural Road,Rainy,Car,Minor
+2018-04-05,12:56,Kandy,Highway,Foggy,Three-Wheeler,Minor
+2018-04-06,20:05,Jaffna,Main Road,Clear,Three-Wheeler,Major
+2018-04-07,11:43,Gampaha,Rural Road,Foggy,Motorcycle,Major
+2018-04-08,19:29,Jaffna,Rural Road,Clear,Truck,Major
+2018-04-09,10:57,Jaffna,Main Road,Rainy,Motorcycle,Minor
+2018-04-10,22:27,Matara,Highway,Rainy,Bus,Major
+2018-04-11,06:32,Matara,Highway,Clear,Car,Major
+2018-04-12,00:56,Gampaha,Rural Road,Rainy,Car,Major
+2018-04-13,19:12,Jaffna,Highway,Rainy,Car,Major
+2018-04-14,08:02,Kandy,Urban Road,Clear,Motorcycle,Major
+2018-04-15,06:05,Galle,Main Road,Clear,Motorcycle,Major
+2018-04-16,07:26,Gampaha,Urban Road,Rainy,Car,Minor
+2018-04-17,08:36,Kurunegala,Highway,Rainy,Motorcycle,Minor
+2018-04-18,00:50,Jaffna,Rural Road,Rainy,Three-Wheeler,Minor
+2018-04-19,09:43,Gampaha,Main Road,Rainy,Three-Wheeler,Minor
+2018-04-20,23:14,Colombo,Highway,Clear,Motorcycle,Minor
+2018-04-21,21:31,Colombo,Highway,Rainy,Car,Minor
+2018-04-22,23:40,Matara,Rural Road,Clear,Motorcycle,Minor
+2018-04-23,19:48,Galle,Rural Road,Clear,Motorcycle,Minor
+2018-04-24,16:57,Kandy,Urban Road,Clear,Motorcycle,Major
+2018-04-25,19:11,Galle,Main Road,Clear,Bus,Fatal
+2018-04-26,06:01,Galle,Main Road,Clear,Three-Wheeler,Minor
+2018-04-27,02:48,Galle,Rural Road,Clear,Truck,Fatal
+2018-04-28,04:48,Galle,Urban Road,Rainy,Truck,Minor
+2018-04-29,23:16,Kurunegala,Main Road,Clear,Bus,Minor
+2018-04-30,16:01,Kurunegala,Rural Road,Clear,Motorcycle,Minor
+2018-05-01,01:27,Matara,Highway,Clear,Bus,Minor
+2018-05-02,21:22,Gampaha,Main Road,Clear,Bus,Major
+2018-05-03,04:31,Colombo,Urban Road,Clear,Car,Major
+2018-05-04,00:00,Galle,Urban Road,Clear,Three-Wheeler,Minor
+2018-05-05,18:01,Matara,Urban Road,Rainy,Truck,Minor
+2018-05-06,20:43,Gampaha,Highway,Rainy,Motorcycle,Minor
+2018-05-07,05:31,Colombo,Main Road,Rainy,Truck,Minor
+2018-05-08,22:03,Jaffna,Main Road,Clear,Truck,Minor
+2018-05-09,22:10,Kandy,Highway,Clear,Three-Wheeler,Minor
+2018-05-10,23:58,Kurunegala,Main Road,Rainy,Truck,Major
+2018-05-11,16:37,Jaffna,Highway,Clear,Truck,Fatal
+2018-05-12,23:04,Colombo,Highway,Clear,Bus,Minor
+2018-05-13,19:33,Jaffna,Highway,Clear,Three-Wheeler,Fatal
+2018-05-14,05:21,Kandy,Urban Road,Clear,Car,Minor
+2018-05-15,10:47,Matara,Main Road,Clear,Motorcycle,Minor
+2018-05-16,15:32,Colombo,Highway,Clear,Truck,Minor
+2018-05-17,08:59,Jaffna,Main Road,Clear,Motorcycle,Major
+2018-05-18,05:15,Kurunegala,Urban Road,Clear,Car,Fatal
+2018-05-19,02:19,Kurunegala,Highway,Rainy,Motorcycle,Major
+2018-05-20,03:18,Gampaha,Rural Road,Rainy,Car,Minor
+2018-05-21,02:18,Jaffna,Urban Road,Rainy,Bus,Major
+2018-05-22,19:31,Galle,Rural Road,Rainy,Truck,Minor
+2018-05-23,06:51,Jaffna,Main Road,Foggy,Car,Major
+2018-05-24,08:32,Matara,Main Road,Clear,Motorcycle,Minor
+2018-05-25,07:38,Colombo,Urban Road,Clear,Truck,Minor
+2018-05-26,17:39,Colombo,Main Road,Clear,Bus,Minor
+2018-05-27,00:10,Matara,Rural Road,Rainy,Truck,Major
+2018-05-28,17:22,Jaffna,Highway,Rainy,Car,Minor
+2018-05-29,09:34,Matara,Highway,Clear,Bus,Major
+2018-05-30,06:59,Kandy,Highway,Foggy,Motorcycle,Minor
+2018-05-31,15:25,Matara,Urban Road,Clear,Bus,Major
+2018-06-01,15:56,Kurunegala,Main Road,Foggy,Bus,Major
+2018-06-02,19:59,Matara,Rural Road,Clear,Three-Wheeler,Major
+2018-06-03,16:01,Colombo,Main Road,Clear,Bus,Minor
+2018-06-04,00:47,Kurunegala,Main Road,Clear,Bus,Minor
+2018-06-05,11:04,Colombo,Main Road,Clear,Truck,Minor
+2018-06-06,04:31,Gampaha,Highway,Clear,Motorcycle,Major
+2018-06-07,22:08,Galle,Rural Road,Clear,Truck,Minor
+2018-06-08,08:34,Colombo,Rural Road,Rainy,Truck,Minor
+2018-06-09,18:47,Kurunegala,Main Road,Clear,Car,Minor
+2018-06-10,15:02,Gampaha,Highway,Clear,Truck,Minor
+2018-06-11,19:23,Colombo,Highway,Rainy,Three-Wheeler,Major
+2018-06-12,21:55,Kandy,Rural Road,Rainy,Three-Wheeler,Minor
+2018-06-13,00:23,Matara,Highway,Clear,Car,Major
+2018-06-14,19:10,Galle,Highway,Clear,Motorcycle,Minor
+2018-06-15,16:07,Colombo,Highway,Clear,Motorcycle,Minor
+2018-06-16,03:37,Gampaha,Urban Road,Clear,Truck,Minor
+2018-06-17,07:19,Kandy,Main Road,Rainy,Truck,Minor
+2018-06-18,02:47,Jaffna,Rural Road,Clear,Truck,Minor
+2018-06-19,02:24,Gampaha,Rural Road,Clear,Motorcycle,Major
+2018-06-20,17:45,Matara,Urban Road,Rainy,Bus,Minor
+2018-06-21,17:01,Gampaha,Main Road,Clear,Three-Wheeler,Major
+2018-06-22,21:34,Kandy,Rural Road,Clear,Bus,Minor
+2018-06-23,15:40,Gampaha,Highway,Clear,Bus,Minor
+2018-06-24,03:32,Kandy,Rural Road,Foggy,Motorcycle,Major
+2018-06-25,03:32,Colombo,Highway,Clear,Bus,Minor
+2018-06-26,13:20,Kandy,Urban Road,Rainy,Car,Minor
+2018-06-27,15:19,Kandy,Highway,Clear,Truck,Minor
+2018-06-28,23:07,Galle,Rural Road,Clear,Car,Minor
+2018-06-29,06:02,Kandy,Rural Road,Rainy,Three-Wheeler,Major
+2018-06-30,16:32,Kandy,Rural Road,Foggy,Truck,Minor
+2018-07-01,15:11,Jaffna,Urban Road,Rainy,Bus,Major
+2018-07-02,18:21,Colombo,Urban Road,Rainy,Three-Wheeler,Major
+2018-07-03,22:21,Matara,Main Road,Rainy,Truck,Minor
+2018-07-04,13:29,Galle,Rural Road,Clear,Bus,Fatal
+2018-07-05,05:37,Jaffna,Highway,Clear,Car,Minor
+2018-07-06,12:50,Kurunegala,Urban Road,Rainy,Truck,Fatal
+2018-07-07,21:07,Colombo,Rural Road,Clear,Bus,Minor
+2018-07-08,01:20,Colombo,Rural Road,Rainy,Car,Major
+2018-07-09,00:27,Kurunegala,Urban Road,Foggy,Three-Wheeler,Minor
+2018-07-10,14:32,Matara,Main Road,Clear,Three-Wheeler,Minor
+2018-07-11,04:59,Kandy,Urban Road,Clear,Three-Wheeler,Major
+2018-07-12,15:18,Jaffna,Urban Road,Rainy,Three-Wheeler,Major
+2018-07-13,03:34,Gampaha,Highway,Clear,Motorcycle,Minor
+2018-07-14,16:16,Galle,Highway,Rainy,Truck,Minor
+2018-07-15,11:27,Gampaha,Main Road,Clear,Truck,Major
+2018-07-16,13:52,Kurunegala,Rural Road,Rainy,Motorcycle,Major
+2018-07-17,05:34,Colombo,Urban Road,Clear,Bus,Fatal
+2018-07-18,08:36,Matara,Main Road,Rainy,Bus,Major
+2018-07-19,23:28,Colombo,Highway,Clear,Three-Wheeler,Fatal
+2018-07-20,16:45,Galle,Urban Road,Clear,Car,Major
+2018-07-21,20:30,Colombo,Rural Road,Clear,Bus,Minor
+2018-07-22,02:59,Colombo,Highway,Rainy,Car,Minor
+2018-07-23,00:51,Galle,Highway,Rainy,Truck,Major
+2018-07-24,20:31,Jaffna,Highway,Clear,Car,Major
+2018-07-25,22:32,Jaffna,Main Road,Clear,Truck,Minor
+2018-07-26,02:17,Galle,Rural Road,Clear,Motorcycle,Minor
+2018-07-27,09:30,Matara,Urban Road,Rainy,Motorcycle,Fatal
+2018-07-28,21:57,Kurunegala,Main Road,Rainy,Three-Wheeler,Minor
+2018-07-29,02:39,Colombo,Main Road,Clear,Bus,Minor
+2018-07-30,13:23,Matara,Main Road,Clear,Three-Wheeler,Minor
+2018-07-31,17:31,Colombo,Highway,Clear,Truck,Minor
+2018-08-01,14:21,Kurunegala,Rural Road,Clear,Three-Wheeler,Minor
+2018-08-02,22:01,Jaffna,Main Road,Clear,Car,Minor
+2018-08-03,09:01,Matara,Urban Road,Foggy,Truck,Minor
+2018-08-04,16:39,Kandy,Rural Road,Clear,Motorcycle,Major
+2018-08-05,00:08,Kandy,Urban Road,Rainy,Bus,Minor
+2018-08-06,10:53,Kandy,Rural Road,Clear,Truck,Major
+2018-08-07,15:38,Jaffna,Urban Road,Clear,Truck,Major
+2018-08-08,09:54,Jaffna,Highway,Rainy,Car,Minor
+2018-08-09,02:49,Kurunegala,Main Road,Rainy,Bus,Major
+2018-08-10,23:12,Colombo,Urban Road,Foggy,Motorcycle,Minor
+2018-08-11,06:56,Kurunegala,Rural Road,Clear,Truck,Major
+2018-08-12,03:44,Kurunegala,Main Road,Clear,Truck,Minor
+2018-08-13,19:00,Jaffna,Main Road,Rainy,Car,Major
+2018-08-14,07:45,Kandy,Rural Road,Clear,Three-Wheeler,Major
+2018-08-15,15:13,Gampaha,Urban Road,Clear,Motorcycle,Minor
+2018-08-16,11:50,Colombo,Highway,Clear,Bus,Minor
+2018-08-17,22:14,Jaffna,Highway,Clear,Truck,Major
+2018-08-18,01:01,Kandy,Urban Road,Rainy,Truck,Major
+2018-08-19,22:21,Matara,Main Road,Clear,Motorcycle,Minor
+2018-08-20,18:24,Gampaha,Main Road,Clear,Three-Wheeler,Major
+2018-08-21,21:57,Gampaha,Main Road,Clear,Truck,Minor
+2018-08-22,21:48,Jaffna,Main Road,Clear,Motorcycle,Major
+2018-08-23,19:41,Galle,Urban Road,Clear,Car,Minor
+2018-08-24,05:14,Colombo,Main Road,Clear,Three-Wheeler,Major
+2018-08-25,21:42,Gampaha,Rural Road,Clear,Bus,Minor
+2018-08-26,04:32,Jaffna,Main Road,Rainy,Truck,Minor
+2018-08-27,07:52,Jaffna,Highway,Clear,Motorcycle,Minor
+2018-08-28,11:43,Kandy,Main Road,Clear,Car,Minor
+2018-08-29,04:38,Matara,Urban Road,Rainy,Bus,Minor
+2018-08-30,03:05,Galle,Highway,Rainy,Motorcycle,Minor
+2018-08-31,12:31,Colombo,Urban Road,Clear,Motorcycle,Major
+2018-09-01,19:29,Kurunegala,Urban Road,Clear,Bus,Minor
+2018-09-02,14:34,Matara,Highway,Clear,Car,Minor
+2018-09-03,22:39,Matara,Urban Road,Rainy,Car,Minor
+2018-09-04,19:15,Kandy,Urban Road,Foggy,Three-Wheeler,Minor
+2018-09-05,12:49,Gampaha,Main Road,Rainy,Truck,Minor
+2018-09-06,09:29,Gampaha,Rural Road,Clear,Bus,Minor
+2018-09-07,18:16,Kandy,Urban Road,Rainy,Bus,Minor
+2018-09-08,23:18,Jaffna,Urban Road,Clear,Bus,Minor
+2018-09-09,22:25,Gampaha,Urban Road,Clear,Car,Minor
+2018-09-10,04:25,Galle,Main Road,Clear,Truck,Minor
+2018-09-11,20:22,Colombo,Rural Road,Foggy,Three-Wheeler,Minor
+2018-09-12,08:11,Matara,Highway,Clear,Motorcycle,Minor
+2018-09-13,20:00,Matara,Main Road,Rainy,Motorcycle,Fatal
+2018-09-14,00:46,Galle,Main Road,Clear,Bus,Minor
+2018-09-15,01:31,Gampaha,Rural Road,Clear,Truck,Major
+2018-09-16,21:47,Matara,Rural Road,Clear,Car,Minor
+2018-09-17,07:44,Kurunegala,Main Road,Clear,Truck,Major
+2018-09-18,20:00,Colombo,Highway,Rainy,Truck,Major
+2018-09-19,15:38,Colombo,Main Road,Clear,Car,Minor
+2018-09-20,04:21,Matara,Rural Road,Rainy,Bus,Fatal
+2018-09-21,22:02,Kandy,Highway,Rainy,Truck,Minor
+2018-09-22,11:25,Matara,Rural Road,Foggy,Motorcycle,Minor
+2018-09-23,15:50,Kandy,Highway,Clear,Car,Major
+2018-09-24,04:21,Matara,Urban Road,Clear,Three-Wheeler,Major
+2018-09-25,13:27,Kurunegala,Rural Road,Clear,Bus,Minor
+2018-09-26,04:46,Jaffna,Rural Road,Foggy,Car,Minor
+2018-09-27,16:29,Colombo,Main Road,Foggy,Three-Wheeler,Minor
+2018-09-28,13:51,Matara,Rural Road,Clear,Three-Wheeler,Minor
+2018-09-29,04:11,Kurunegala,Rural Road,Rainy,Truck,Major
+2018-09-30,15:25,Kandy,Urban Road,Clear,Truck,Minor
+2018-10-01,15:20,Kandy,Rural Road,Rainy,Truck,Minor
+2018-10-02,06:35,Colombo,Urban Road,Clear,Car,Minor
+2018-10-03,00:29,Galle,Urban Road,Rainy,Car,Minor
+2018-10-04,04:22,Matara,Urban Road,Clear,Bus,Minor
+2018-10-05,09:53,Gampaha,Urban Road,Rainy,Truck,Major
+2018-10-06,04:35,Kandy,Highway,Rainy,Three-Wheeler,Fatal
+2018-10-07,01:51,Jaffna,Main Road,Rainy,Motorcycle,Major
+2018-10-08,09:57,Jaffna,Highway,Clear,Bus,Minor
+2018-10-09,18:57,Kandy,Rural Road,Clear,Car,Major
+2018-10-10,00:55,Galle,Highway,Clear,Bus,Major
+2018-10-11,04:44,Galle,Highway,Clear,Bus,Major
+2018-10-12,03:15,Kurunegala,Rural Road,Clear,Bus,Minor
+2018-10-13,23:15,Jaffna,Rural Road,Foggy,Bus,Minor
+2018-10-14,22:01,Kurunegala,Rural Road,Clear,Motorcycle,Minor
+2018-10-15,16:27,Jaffna,Highway,Clear,Truck,Minor
+2018-10-16,19:23,Matara,Highway,Clear,Three-Wheeler,Minor
+2018-10-17,11:49,Matara,Rural Road,Clear,Bus,Minor
+2018-10-18,02:59,Gampaha,Main Road,Rainy,Bus,Minor
+2018-10-19,00:32,Matara,Main Road,Clear,Bus,Major
+2018-10-20,18:42,Gampaha,Urban Road,Foggy,Truck,Minor
+2018-10-21,04:11,Matara,Rural Road,Clear,Car,Minor
+2018-10-22,02:00,Colombo,Urban Road,Foggy,Car,Fatal
+2018-10-23,00:39,Matara,Main Road,Rainy,Motorcycle,Fatal
+2018-10-24,09:42,Kurunegala,Urban Road,Clear,Car,Major
+2018-10-25,11:28,Kandy,Rural Road,Foggy,Bus,Fatal
+2018-10-26,12:11,Kurunegala,Rural Road,Clear,Bus,Minor
+2018-10-27,13:01,Kandy,Rural Road,Rainy,Bus,Fatal
+2018-10-28,18:49,Galle,Highway,Clear,Motorcycle,Minor
+2018-10-29,02:22,Kurunegala,Urban Road,Rainy,Bus,Minor
+2018-10-30,16:25,Galle,Main Road,Rainy,Car,Minor
+2018-10-31,07:28,Gampaha,Main Road,Rainy,Truck,Minor
+2018-11-01,09:25,Gampaha,Main Road,Rainy,Truck,Minor
+2018-11-02,01:50,Colombo,Highway,Clear,Three-Wheeler,Major
+2018-11-03,08:06,Matara,Highway,Clear,Car,Major
+2018-11-04,03:57,Kurunegala,Rural Road,Clear,Bus,Minor
+2018-11-05,20:49,Galle,Main Road,Clear,Truck,Minor
+2018-11-06,12:10,Kandy,Highway,Rainy,Car,Major
+2018-11-07,23:35,Gampaha,Rural Road,Clear,Truck,Major
+2018-11-08,20:56,Matara,Main Road,Foggy,Bus,Minor
+2018-11-09,03:09,Gampaha,Urban Road,Rainy,Truck,Major
+2018-11-10,04:08,Kandy,Rural Road,Rainy,Three-Wheeler,Minor
+2018-11-11,23:34,Matara,Highway,Clear,Three-Wheeler,Minor
+2018-11-12,16:34,Matara,Highway,Rainy,Truck,Fatal
+2018-11-13,15:35,Galle,Rural Road,Foggy,Car,Minor
+2018-11-14,17:48,Galle,Rural Road,Clear,Car,Minor
+2018-11-15,06:31,Kurunegala,Highway,Rainy,Car,Major
+2018-11-16,23:22,Kurunegala,Urban Road,Rainy,Truck,Major
+2018-11-17,04:11,Jaffna,Main Road,Clear,Car,Minor
+2018-11-18,16:54,Jaffna,Urban Road,Clear,Bus,Minor
+2018-11-19,12:22,Colombo,Rural Road,Clear,Three-Wheeler,Minor
+2018-11-20,02:40,Gampaha,Urban Road,Clear,Bus,Major
+2018-11-21,16:48,Kurunegala,Highway,Clear,Car,Minor
+2018-11-22,19:47,Galle,Rural Road,Clear,Bus,Minor
+2018-11-23,21:12,Kandy,Main Road,Clear,Car,Fatal
+2018-11-24,18:48,Galle,Highway,Clear,Truck,Minor
+2018-11-25,03:11,Gampaha,Highway,Foggy,Bus,Minor
+2018-11-26,08:18,Jaffna,Main Road,Clear,Truck,Minor
+2018-11-27,11:08,Galle,Main Road,Foggy,Truck,Major
+2018-11-28,06:27,Colombo,Urban Road,Clear,Motorcycle,Minor
+2018-11-29,13:30,Gampaha,Rural Road,Clear,Car,Minor
+2018-11-30,19:18,Jaffna,Main Road,Clear,Three-Wheeler,Major
+2018-12-01,14:15,Kandy,Main Road,Clear,Car,Minor
+2018-12-02,20:04,Jaffna,Rural Road,Clear,Three-Wheeler,Minor
+2018-12-03,02:11,Matara,Main Road,Rainy,Car,Minor
+2018-12-04,19:58,Colombo,Main Road,Clear,Truck,Minor
+2018-12-05,20:35,Gampaha,Urban Road,Rainy,Bus,Minor
+2018-12-06,20:22,Kandy,Highway,Rainy,Bus,Minor
+2018-12-07,15:56,Colombo,Highway,Clear,Motorcycle,Minor
+2018-12-08,06:44,Jaffna,Highway,Clear,Three-Wheeler,Minor
+2018-12-09,20:41,Colombo,Highway,Rainy,Three-Wheeler,Major
+2018-12-10,06:13,Gampaha,Main Road,Clear,Three-Wheeler,Fatal
+2018-12-11,04:34,Kurunegala,Rural Road,Clear,Truck,Major
+2018-12-12,22:28,Colombo,Rural Road,Foggy,Three-Wheeler,Major
+2018-12-13,10:10,Matara,Urban Road,Clear,Bus,Minor
+2018-12-14,17:46,Colombo,Urban Road,Rainy,Truck,Fatal
+2018-12-15,11:08,Jaffna,Main Road,Foggy,Car,Minor
+2018-12-16,09:57,Jaffna,Rural Road,Clear,Three-Wheeler,Fatal
+2018-12-17,11:16,Kandy,Rural Road,Clear,Three-Wheeler,Fatal
+2018-12-18,05:06,Jaffna,Highway,Clear,Car,Major
+2018-12-19,13:12,Galle,Main Road,Clear,Three-Wheeler,Fatal
+2018-12-20,07:41,Gampaha,Main Road,Clear,Car,Minor
+2018-12-21,08:49,Gampaha,Highway,Rainy,Truck,Minor
+2018-12-22,01:04,Kurunegala,Main Road,Clear,Bus,Minor
+2018-12-23,04:37,Kurunegala,Main Road,Clear,Car,Minor
+2018-12-24,18:07,Gampaha,Urban Road,Foggy,Motorcycle,Minor
+2018-12-25,15:44,Matara,Rural Road,Rainy,Car,Major
+2018-12-26,00:21,Kurunegala,Main Road,Rainy,Three-Wheeler,Fatal
+2018-12-27,19:16,Kandy,Urban Road,Clear,Truck,Minor
+2018-12-28,06:24,Jaffna,Rural Road,Rainy,Truck,Major
+2018-12-29,12:03,Gampaha,Highway,Clear,Car,Fatal
+2018-12-30,03:05,Kurunegala,Urban Road,Clear,Bus,Fatal
+2018-12-31,18:43,Gampaha,Urban Road,Clear,Motorcycle,Fatal
+2019-01-01,21:38,Galle,Rural Road,Rainy,Truck,Minor
+2019-01-02,09:25,Colombo,Highway,Clear,Three-Wheeler,Fatal
+2019-01-03,18:38,Jaffna,Urban Road,Clear,Three-Wheeler,Major
+2019-01-04,02:44,Gampaha,Main Road,Clear,Bus,Minor
+2019-01-05,12:49,Colombo,Main Road,Clear,Truck,Minor
+2019-01-06,19:27,Kurunegala,Main Road,Rainy,Car,Major
+2019-01-07,07:40,Colombo,Highway,Rainy,Three-Wheeler,Minor
+2019-01-08,06:00,Jaffna,Urban Road,Rainy,Bus,Major
+2019-01-09,02:12,Gampaha,Main Road,Clear,Truck,Major
+2019-01-10,16:24,Galle,Highway,Clear,Truck,Minor
+2019-01-11,23:32,Matara,Main Road,Clear,Truck,Minor
+2019-01-12,05:52,Kurunegala,Rural Road,Clear,Truck,Major
+2019-01-13,05:57,Gampaha,Urban Road,Clear,Truck,Minor
+2019-01-14,11:44,Jaffna,Urban Road,Rainy,Three-Wheeler,Minor
+2019-01-15,12:46,Kurunegala,Highway,Clear,Bus,Minor
+2019-01-16,20:15,Kandy,Highway,Clear,Truck,Minor
+2019-01-17,21:20,Colombo,Urban Road,Clear,Motorcycle,Fatal
+2019-01-18,10:59,Matara,Main Road,Clear,Motorcycle,Minor
+2019-01-19,04:35,Jaffna,Main Road,Clear,Bus,Major
+2019-01-20,02:18,Kandy,Rural Road,Foggy,Car,Minor
+2019-01-21,19:56,Gampaha,Main Road,Rainy,Car,Minor
+2019-01-22,17:46,Galle,Highway,Foggy,Car,Major
+2019-01-23,08:48,Kurunegala,Highway,Clear,Motorcycle,Major
+2019-01-24,13:14,Colombo,Main Road,Clear,Car,Minor
+2019-01-25,00:52,Kurunegala,Highway,Clear,Three-Wheeler,Minor
+2019-01-26,21:53,Matara,Urban Road,Clear,Truck,Minor
+2019-01-27,02:15,Gampaha,Urban Road,Rainy,Motorcycle,Minor
+2019-01-28,22:56,Kurunegala,Main Road,Clear,Bus,Major
+2019-01-29,10:11,Colombo,Urban Road,Clear,Bus,Minor
+2019-01-30,09:31,Gampaha,Urban Road,Clear,Truck,Minor
+2019-01-31,15:07,Kurunegala,Rural Road,Clear,Motorcycle,Minor
+2019-02-01,05:11,Galle,Rural Road,Rainy,Car,Fatal
+2019-02-02,23:27,Jaffna,Urban Road,Clear,Car,Fatal
+2019-02-03,20:07,Gampaha,Main Road,Clear,Three-Wheeler,Minor
+2019-02-04,03:25,Jaffna,Rural Road,Clear,Three-Wheeler,Major
+2019-02-05,07:57,Gampaha,Highway,Clear,Car,Minor
+2019-02-06,17:27,Galle,Highway,Rainy,Bus,Minor
+2019-02-07,04:40,Jaffna,Highway,Rainy,Bus,Major
+2019-02-08,03:26,Kandy,Main Road,Foggy,Three-Wheeler,Fatal
+2019-02-09,21:16,Colombo,Urban Road,Rainy,Truck,Fatal
+2019-02-10,08:32,Kandy,Highway,Clear,Car,Minor
+2019-02-11,20:19,Kurunegala,Main Road,Rainy,Three-Wheeler,Minor
+2019-02-12,12:27,Galle,Rural Road,Clear,Three-Wheeler,Major
+2019-02-13,15:28,Kandy,Urban Road,Clear,Car,Minor
+2019-02-14,12:45,Gampaha,Rural Road,Rainy,Car,Minor
+2019-02-15,02:05,Kurunegala,Main Road,Clear,Bus,Minor
+2019-02-16,17:50,Kurunegala,Highway,Foggy,Truck,Major
+2019-02-17,04:46,Kandy,Highway,Clear,Truck,Minor
+2019-02-18,01:09,Kandy,Main Road,Rainy,Car,Minor
+2019-02-19,23:29,Galle,Highway,Rainy,Motorcycle,Fatal
+2019-02-20,17:58,Colombo,Urban Road,Rainy,Three-Wheeler,Minor
+2019-02-21,12:04,Kandy,Main Road,Rainy,Three-Wheeler,Minor
+2019-02-22,22:55,Matara,Rural Road,Rainy,Car,Minor
+2019-02-23,00:53,Kandy,Main Road,Clear,Motorcycle,Minor
+2019-02-24,00:17,Jaffna,Urban Road,Clear,Bus,Minor
+2019-02-25,14:48,Gampaha,Urban Road,Clear,Car,Minor
+2019-02-26,10:20,Matara,Main Road,Rainy,Car,Major
+2019-02-27,21:58,Matara,Main Road,Clear,Three-Wheeler,Minor
+2019-02-28,16:12,Jaffna,Highway,Rainy,Car,Fatal
+2019-03-01,00:33,Jaffna,Urban Road,Clear,Car,Minor
+2019-03-02,08:34,Kurunegala,Main Road,Clear,Car,Minor
+2019-03-03,00:20,Colombo,Main Road,Rainy,Three-Wheeler,Minor
+2019-03-04,15:54,Gampaha,Urban Road,Clear,Bus,Minor
+2019-03-05,05:27,Galle,Main Road,Clear,Bus,Major
+2019-03-06,16:04,Matara,Highway,Clear,Car,Minor
+2019-03-07,04:37,Galle,Urban Road,Foggy,Three-Wheeler,Minor
+2019-03-08,02:52,Kandy,Highway,Rainy,Bus,Major
+2019-03-09,22:36,Kandy,Highway,Clear,Bus,Fatal
+2019-03-10,20:36,Galle,Highway,Clear,Bus,Major
+2019-03-11,09:09,Kandy,Highway,Clear,Three-Wheeler,Minor
+2019-03-12,18:16,Colombo,Urban Road,Rainy,Three-Wheeler,Major
+2019-03-13,20:13,Jaffna,Highway,Rainy,Car,Minor
+2019-03-14,08:45,Kandy,Highway,Clear,Truck,Minor
+2019-03-15,00:50,Kurunegala,Main Road,Clear,Bus,Minor
+2019-03-16,12:12,Kandy,Urban Road,Clear,Truck,Minor
+2019-03-17,03:00,Gampaha,Urban Road,Rainy,Three-Wheeler,Minor
+2019-03-18,16:39,Colombo,Rural Road,Rainy,Three-Wheeler,Minor
+2019-03-19,01:27,Gampaha,Urban Road,Clear,Three-Wheeler,Major
+2019-03-20,07:38,Gampaha,Urban Road,Clear,Truck,Minor
+2019-03-21,01:53,Kurunegala,Rural Road,Clear,Three-Wheeler,Minor
+2019-03-22,21:02,Colombo,Urban Road,Foggy,Car,Minor
+2019-03-23,17:11,Colombo,Urban Road,Clear,Three-Wheeler,Fatal
+2019-03-24,00:53,Colombo,Urban Road,Rainy,Motorcycle,Minor
+2019-03-25,11:04,Colombo,Urban Road,Rainy,Truck,Minor
+2019-03-26,16:47,Colombo,Rural Road,Clear,Motorcycle,Major
+2019-03-27,14:22,Kurunegala,Urban Road,Clear,Three-Wheeler,Major
+2019-03-28,14:36,Kandy,Urban Road,Clear,Car,Minor
+2019-03-29,20:13,Gampaha,Rural Road,Rainy,Bus,Major
+2019-03-30,01:10,Colombo,Main Road,Rainy,Three-Wheeler,Major
+2019-03-31,18:38,Matara,Highway,Rainy,Car,Major
+2019-04-01,05:59,Kandy,Main Road,Clear,Truck,Minor
+2019-04-02,01:37,Kandy,Rural Road,Clear,Motorcycle,Major
+2019-04-03,17:33,Gampaha,Highway,Foggy,Motorcycle,Minor
+2019-04-04,17:29,Kurunegala,Rural Road,Rainy,Motorcycle,Minor
+2019-04-05,14:26,Galle,Rural Road,Clear,Truck,Minor
+2019-04-06,18:33,Galle,Urban Road,Foggy,Car,Minor
+2019-04-07,19:56,Kandy,Highway,Rainy,Truck,Minor
+2019-04-08,05:32,Jaffna,Urban Road,Clear,Motorcycle,Major
+2019-04-09,23:14,Jaffna,Highway,Rainy,Three-Wheeler,Minor
+2019-04-10,22:41,Gampaha,Rural Road,Rainy,Bus,Minor
+2019-04-11,18:16,Galle,Rural Road,Rainy,Truck,Minor
+2019-04-12,04:28,Kandy,Main Road,Clear,Truck,Minor
+2019-04-13,03:09,Kurunegala,Highway,Clear,Car,Fatal
+2019-04-14,23:16,Galle,Urban Road,Foggy,Car,Minor
+2019-04-15,09:16,Kandy,Main Road,Clear,Truck,Minor
+2019-04-16,19:23,Kandy,Main Road,Clear,Motorcycle,Minor
+2019-04-17,04:33,Colombo,Main Road,Clear,Bus,Minor
+2019-04-18,05:52,Kurunegala,Urban Road,Clear,Car,Minor
+2019-04-19,01:12,Colombo,Main Road,Rainy,Motorcycle,Major
+2019-04-20,10:42,Gampaha,Urban Road,Foggy,Three-Wheeler,Fatal
+2019-04-21,15:10,Colombo,Main Road,Clear,Car,Minor
+2019-04-22,18:46,Matara,Urban Road,Clear,Motorcycle,Major
+2019-04-23,22:54,Colombo,Rural Road,Clear,Motorcycle,Major
+2019-04-24,15:30,Matara,Rural Road,Rainy,Bus,Major
+2019-04-25,10:53,Galle,Rural Road,Rainy,Bus,Minor
+2019-04-26,15:07,Jaffna,Rural Road,Clear,Three-Wheeler,Minor
+2019-04-27,03:39,Kandy,Rural Road,Rainy,Motorcycle,Minor
+2019-04-28,03:55,Matara,Main Road,Rainy,Motorcycle,Major
+2019-04-29,02:31,Kurunegala,Main Road,Rainy,Bus,Major
+2019-04-30,02:26,Colombo,Main Road,Foggy,Car,Minor
+2019-05-01,17:57,Matara,Urban Road,Clear,Car,Minor
+2019-05-02,18:18,Kurunegala,Urban Road,Rainy,Truck,Fatal
+2019-05-03,20:04,Jaffna,Urban Road,Clear,Bus,Major
+2019-05-04,17:27,Jaffna,Urban Road,Rainy,Truck,Fatal
+2019-05-05,09:21,Colombo,Rural Road,Rainy,Bus,Major
+2019-05-06,20:05,Gampaha,Rural Road,Rainy,Three-Wheeler,Minor
+2019-05-07,00:04,Colombo,Rural Road,Rainy,Motorcycle,Minor
+2019-05-08,08:11,Galle,Highway,Clear,Three-Wheeler,Major
+2019-05-09,13:33,Matara,Main Road,Clear,Bus,Minor
+2019-05-10,16:13,Kandy,Urban Road,Foggy,Motorcycle,Minor
+2019-05-11,12:26,Gampaha,Urban Road,Foggy,Car,Major
+2019-05-12,08:25,Colombo,Rural Road,Clear,Car,Minor
+2019-05-13,14:56,Kurunegala,Urban Road,Clear,Truck,Major
+2019-05-14,21:46,Gampaha,Urban Road,Clear,Bus,Minor
+2019-05-15,23:29,Matara,Main Road,Rainy,Bus,Fatal
+2019-05-16,10:47,Gampaha,Rural Road,Rainy,Car,Minor
+2019-05-17,16:25,Matara,Main Road,Clear,Three-Wheeler,Minor
+2019-05-18,03:00,Colombo,Highway,Clear,Motorcycle,Major
+2019-05-19,07:48,Matara,Highway,Rainy,Three-Wheeler,Minor
+2019-05-20,02:51,Gampaha,Highway,Rainy,Three-Wheeler,Major
+2019-05-21,14:46,Kurunegala,Rural Road,Clear,Car,Major
+2019-05-22,23:21,Jaffna,Urban Road,Clear,Car,Minor
+2019-05-23,13:25,Gampaha,Rural Road,Clear,Car,Minor
+2019-05-24,22:13,Matara,Rural Road,Clear,Truck,Minor
+2019-05-25,23:01,Jaffna,Urban Road,Clear,Three-Wheeler,Minor
+2019-05-26,12:25,Matara,Main Road,Rainy,Bus,Fatal
+2019-05-27,13:58,Kurunegala,Highway,Rainy,Motorcycle,Major
+2019-05-28,23:50,Matara,Main Road,Rainy,Truck,Major
+2019-05-29,06:02,Colombo,Highway,Rainy,Bus,Major
+2019-05-30,14:22,Kandy,Rural Road,Clear,Three-Wheeler,Minor
+2019-05-31,13:42,Gampaha,Highway,Clear,Car,Fatal
+2019-06-01,14:59,Kandy,Rural Road,Clear,Three-Wheeler,Major
+2019-06-02,12:17,Matara,Main Road,Clear,Motorcycle,Major
+2019-06-03,05:34,Kurunegala,Rural Road,Rainy,Truck,Major
+2019-06-04,18:14,Gampaha,Main Road,Foggy,Truck,Minor
+2019-06-05,22:36,Matara,Urban Road,Clear,Motorcycle,Major
+2019-06-06,09:38,Jaffna,Urban Road,Clear,Bus,Minor
+2019-06-07,16:38,Galle,Urban Road,Rainy,Bus,Minor
+2019-06-08,21:25,Matara,Rural Road,Clear,Truck,Minor
+2019-06-09,11:24,Kandy,Urban Road,Clear,Truck,Fatal
+2019-06-10,16:12,Gampaha,Highway,Rainy,Car,Major
+2019-06-11,19:24,Kandy,Main Road,Rainy,Bus,Major
+2019-06-12,03:09,Gampaha,Main Road,Clear,Motorcycle,Major
+2019-06-13,02:40,Matara,Highway,Clear,Bus,Minor
+2019-06-14,12:17,Colombo,Rural Road,Rainy,Car,Fatal
+2019-06-15,14:35,Jaffna,Rural Road,Clear,Truck,Minor
+2019-06-16,14:21,Matara,Main Road,Clear,Truck,Minor
+2019-06-17,01:46,Kandy,Urban Road,Rainy,Car,Minor
+2019-06-18,07:39,Galle,Rural Road,Clear,Motorcycle,Major
+2019-06-19,16:43,Galle,Rural Road,Rainy,Truck,Major
+2019-06-20,18:41,Kurunegala,Highway,Clear,Three-Wheeler,Minor
+2019-06-21,08:36,Gampaha,Highway,Foggy,Truck,Minor
+2019-06-22,05:51,Kandy,Urban Road,Clear,Three-Wheeler,Major
+2019-06-23,01:58,Kurunegala,Rural Road,Clear,Car,Minor
+2019-06-24,23:58,Kandy,Rural Road,Clear,Car,Major
+2019-06-25,12:05,Gampaha,Highway,Clear,Truck,Fatal
+2019-06-26,04:56,Matara,Rural Road,Rainy,Bus,Minor
+2019-06-27,00:52,Matara,Main Road,Foggy,Three-Wheeler,Minor
+2019-06-28,21:20,Galle,Highway,Clear,Motorcycle,Major
+2019-06-29,05:05,Matara,Urban Road,Clear,Truck,Major
+2019-06-30,22:47,Matara,Highway,Rainy,Motorcycle,Minor
+2019-07-01,03:29,Colombo,Rural Road,Rainy,Truck,Fatal
+2019-07-02,10:29,Galle,Urban Road,Clear,Bus,Minor
+2019-07-03,23:54,Kurunegala,Highway,Clear,Bus,Minor
+2019-07-04,08:54,Jaffna,Main Road,Clear,Bus,Major
+2019-07-05,02:50,Colombo,Main Road,Rainy,Bus,Major
+2019-07-06,07:36,Kurunegala,Highway,Clear,Car,Minor
+2019-07-07,03:23,Gampaha,Main Road,Rainy,Car,Major
+2019-07-08,05:01,Colombo,Main Road,Clear,Three-Wheeler,Minor
+2019-07-09,19:27,Kurunegala,Main Road,Rainy,Motorcycle,Minor
+2019-07-10,10:03,Gampaha,Urban Road,Clear,Truck,Minor
+2019-07-11,14:05,Galle,Main Road,Clear,Truck,Major
+2019-07-12,21:48,Jaffna,Main Road,Clear,Car,Minor
+2019-07-13,23:37,Gampaha,Main Road,Rainy,Truck,Minor
+2019-07-14,18:56,Matara,Urban Road,Clear,Car,Minor
+2019-07-15,01:14,Kandy,Highway,Clear,Three-Wheeler,Major
+2019-07-16,10:07,Gampaha,Rural Road,Clear,Motorcycle,Major
+2019-07-17,18:44,Gampaha,Main Road,Clear,Three-Wheeler,Major
+2019-07-18,11:04,Jaffna,Highway,Rainy,Bus,Minor
+2019-07-19,05:25,Kandy,Main Road,Rainy,Bus,Major
+2019-07-20,21:03,Matara,Urban Road,Rainy,Bus,Minor
+2019-07-21,18:19,Kurunegala,Highway,Clear,Three-Wheeler,Major
+2019-07-22,00:19,Kurunegala,Urban Road,Rainy,Truck,Fatal
+2019-07-23,16:11,Gampaha,Main Road,Clear,Motorcycle,Minor
+2019-07-24,14:00,Kandy,Main Road,Clear,Bus,Major
+2019-07-25,13:37,Kandy,Urban Road,Clear,Bus,Minor
+2019-07-26,04:10,Matara,Rural Road,Clear,Bus,Minor
+2019-07-27,03:12,Jaffna,Urban Road,Rainy,Motorcycle,Minor
+2019-07-28,10:02,Galle,Main Road,Rainy,Bus,Minor
+2019-07-29,00:05,Kurunegala,Urban Road,Rainy,Motorcycle,Minor
+2019-07-30,17:55,Jaffna,Rural Road,Clear,Bus,Major
+2019-07-31,09:04,Colombo,Urban Road,Clear,Three-Wheeler,Minor
+2019-08-01,22:09,Kurunegala,Rural Road,Clear,Three-Wheeler,Major
+2019-08-02,11:01,Jaffna,Rural Road,Clear,Motorcycle,Minor
+2019-08-03,12:39,Kurunegala,Urban Road,Clear,Three-Wheeler,Minor
+2019-08-04,01:19,Galle,Urban Road,Clear,Motorcycle,Major
+2019-08-05,00:36,Colombo,Highway,Clear,Three-Wheeler,Minor
+2019-08-06,08:16,Galle,Main Road,Clear,Three-Wheeler,Minor
+2019-08-07,08:10,Matara,Rural Road,Rainy,Motorcycle,Major
+2019-08-08,14:23,Colombo,Highway,Foggy,Truck,Minor
+2019-08-09,05:54,Gampaha,Urban Road,Foggy,Three-Wheeler,Minor
+2019-08-10,02:29,Jaffna,Main Road,Rainy,Bus,Minor
+2019-08-11,16:04,Colombo,Highway,Clear,Truck,Fatal
+2019-08-12,11:49,Matara,Rural Road,Rainy,Motorcycle,Major
+2019-08-13,13:52,Matara,Highway,Rainy,Truck,Major
+2019-08-14,23:10,Galle,Rural Road,Clear,Car,Major
+2019-08-15,08:33,Kurunegala,Urban Road,Clear,Car,Minor
+2019-08-16,11:34,Colombo,Main Road,Rainy,Three-Wheeler,Minor
+2019-08-17,02:00,Jaffna,Main Road,Clear,Three-Wheeler,Major
+2019-08-18,07:21,Colombo,Main Road,Clear,Bus,Minor
+2019-08-19,07:10,Kandy,Urban Road,Clear,Truck,Minor
+2019-08-20,08:36,Kurunegala,Rural Road,Clear,Car,Minor
+2019-08-21,13:59,Jaffna,Urban Road,Clear,Three-Wheeler,Minor
+2019-08-22,02:20,Jaffna,Main Road,Clear,Truck,Fatal
+2019-08-23,04:04,Gampaha,Urban Road,Clear,Three-Wheeler,Minor
